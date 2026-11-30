@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Orchidarium automated Cattleya open-data catalogue",
-    "generatedAt": "2026-11-23T16:25:14.585948+00:00",
+    "generatedAt": "2026-11-30T17:21:14.369441+00:00",
     "recordCount": 288,
     "genusGbifKey": 2800821,
     "sources": [
@@ -153,7 +153,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:07.906000+00:00",
+        "retrievedAt": "2026-11-30T16:53:13.948139+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -240,7 +240,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:09.150670+00:00",
+        "retrievedAt": "2026-11-30T16:53:15.051433+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -296,7 +296,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:11.199214+00:00",
+        "retrievedAt": "2026-11-30T16:53:17.068340+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -366,7 +366,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:13.038034+00:00",
+        "retrievedAt": "2026-11-30T16:53:18.814937+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -429,7 +429,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:14.813138+00:00",
+        "retrievedAt": "2026-11-30T16:53:20.546798+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -574,7 +574,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:15.922765+00:00",
+        "retrievedAt": "2026-11-30T16:53:22.029611+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -665,7 +665,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:17.845701+00:00",
+        "retrievedAt": "2026-11-30T16:53:23.858820+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -721,7 +721,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:19.692760+00:00",
+        "retrievedAt": "2026-11-30T16:53:25.696597+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -831,7 +831,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:20.703425+00:00",
+        "retrievedAt": "2026-11-30T16:53:26.698035+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -879,7 +879,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:57:22.976320+00:00",
+        "retrievedAt": "2026-11-30T16:53:28.797624+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -980,7 +980,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:01.097190+00:00",
+        "retrievedAt": "2026-11-30T16:54:00.558445+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1125,7 +1125,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:02.746230+00:00",
+        "retrievedAt": "2026-11-30T16:54:02.119296+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1237,7 +1237,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:04.809632+00:00",
+        "retrievedAt": "2026-11-30T16:54:04.073155+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1331,7 +1331,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:05.580568+00:00",
+        "retrievedAt": "2026-11-30T16:54:04.935997+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1394,7 +1394,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:07.776112+00:00",
+        "retrievedAt": "2026-11-30T16:54:06.716700+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1532,7 +1532,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:08.747727+00:00",
+        "retrievedAt": "2026-11-30T16:54:08.043157+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1588,7 +1588,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:10.634490+00:00",
+        "retrievedAt": "2026-11-30T16:54:10.608833+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1636,7 +1636,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:12.429907+00:00",
+        "retrievedAt": "2026-11-30T16:54:12.425466+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1717,7 +1717,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:13.223602+00:00",
+        "retrievedAt": "2026-11-30T16:54:13.038551+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1820,7 +1820,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:58:14.553221+00:00",
+        "retrievedAt": "2026-11-30T16:54:14.616838+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1909,7 +1909,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:00.989671+00:00",
+        "retrievedAt": "2026-11-30T16:55:01.620402+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -1979,7 +1979,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:03.291248+00:00",
+        "retrievedAt": "2026-11-30T16:55:03.918414+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2027,7 +2027,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:05.107332+00:00",
+        "retrievedAt": "2026-11-30T16:55:05.744040+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2200,7 +2200,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:06.310620+00:00",
+        "retrievedAt": "2026-11-30T16:55:07.287706+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2248,7 +2248,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:08.342168+00:00",
+        "retrievedAt": "2026-11-30T16:55:09.567250+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2329,7 +2329,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:09.953468+00:00",
+        "retrievedAt": "2026-11-30T16:55:10.922737+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2394,7 +2394,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:10.587900+00:00",
+        "retrievedAt": "2026-11-30T16:55:11.491333+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2485,7 +2485,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:13.054486+00:00",
+        "retrievedAt": "2026-11-30T16:55:13.976899+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2533,7 +2533,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:14.800845+00:00",
+        "retrievedAt": "2026-11-30T16:55:15.674303+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2624,7 +2624,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T15:59:17.112450+00:00",
+        "retrievedAt": "2026-11-30T16:55:17.790592+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2687,7 +2687,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:02.056216+00:00",
+        "retrievedAt": "2026-11-30T16:56:01.953889+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2760,7 +2760,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:03.523795+00:00",
+        "retrievedAt": "2026-11-30T16:56:02.833002+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2808,7 +2808,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:05.521296+00:00",
+        "retrievedAt": "2026-11-30T16:56:04.533771+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2856,7 +2856,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:07.208042+00:00",
+        "retrievedAt": "2026-11-30T16:56:06.255151+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2904,7 +2904,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:09.010163+00:00",
+        "retrievedAt": "2026-11-30T16:56:09.899114+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -2960,7 +2960,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:10.773182+00:00",
+        "retrievedAt": "2026-11-30T16:56:12.633360+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3023,7 +3023,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:13.015729+00:00",
+        "retrievedAt": "2026-11-30T16:56:14.525722+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3093,7 +3093,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:15.469367+00:00",
+        "retrievedAt": "2026-11-30T16:56:16.988423+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3163,7 +3163,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:17.536570+00:00",
+        "retrievedAt": "2026-11-30T16:56:18.828626+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3324,7 +3324,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:00:21.123230+00:00",
+        "retrievedAt": "2026-11-30T16:56:21.485569+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3560,7 +3560,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:01.254747+00:00",
+        "retrievedAt": "2026-11-30T16:57:01.433480+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3608,7 +3608,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:03.789425+00:00",
+        "retrievedAt": "2026-11-30T16:57:03.913284+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3656,7 +3656,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:06.597700+00:00",
+        "retrievedAt": "2026-11-30T16:57:05.733610+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3801,7 +3801,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:08.031070+00:00",
+        "retrievedAt": "2026-11-30T16:57:06.972140+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3871,7 +3871,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:10.457526+00:00",
+        "retrievedAt": "2026-11-30T16:57:09.004305+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3919,7 +3919,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:12.360515+00:00",
+        "retrievedAt": "2026-11-30T16:57:11.224155+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -3967,7 +3967,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:14.619087+00:00",
+        "retrievedAt": "2026-11-30T16:57:13.213103+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4133,7 +4133,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:16.471093+00:00",
+        "retrievedAt": "2026-11-30T16:57:15.242080+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4181,7 +4181,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:18.676100+00:00",
+        "retrievedAt": "2026-11-30T16:57:17.291501+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4284,7 +4284,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:01:19.489567+00:00",
+        "retrievedAt": "2026-11-30T16:57:18.141373+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4354,7 +4354,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:02.320693+00:00",
+        "retrievedAt": "2026-11-30T16:58:02.187077+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4562,7 +4562,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:04.542740+00:00",
+        "retrievedAt": "2026-11-30T16:58:04.093227+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4812,7 +4812,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:05.947951+00:00",
+        "retrievedAt": "2026-11-30T16:58:05.225660+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4882,7 +4882,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:08.384766+00:00",
+        "retrievedAt": "2026-11-30T16:58:06.958478+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -4938,7 +4938,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:10.175764+00:00",
+        "retrievedAt": "2026-11-30T16:58:08.647604+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5015,7 +5015,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:12.903307+00:00",
+        "retrievedAt": "2026-11-30T16:58:10.493023+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5063,7 +5063,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:14.931138+00:00",
+        "retrievedAt": "2026-11-30T16:58:12.166349+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5111,7 +5111,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:16.835755+00:00",
+        "retrievedAt": "2026-11-30T16:58:13.895181+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5188,7 +5188,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:18.807712+00:00",
+        "retrievedAt": "2026-11-30T16:58:15.720163+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5251,7 +5251,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:02:20.674072+00:00",
+        "retrievedAt": "2026-11-30T16:58:17.434412+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5314,7 +5314,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:02.005918+00:00",
+        "retrievedAt": "2026-11-30T16:59:01.726563+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5408,7 +5408,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:03.159643+00:00",
+        "retrievedAt": "2026-11-30T16:59:03.149359+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5464,7 +5464,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:05.534073+00:00",
+        "retrievedAt": "2026-11-30T16:59:04.881756+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5527,7 +5527,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:08.197387+00:00",
+        "retrievedAt": "2026-11-30T16:59:06.728403+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5637,7 +5637,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:10.230146+00:00",
+        "retrievedAt": "2026-11-30T16:59:08.415021+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5733,7 +5733,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:11.715579+00:00",
+        "retrievedAt": "2026-11-30T16:59:10.082794+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5781,7 +5781,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:13.528568+00:00",
+        "retrievedAt": "2026-11-30T16:59:11.959397+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5829,7 +5829,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:15.428567+00:00",
+        "retrievedAt": "2026-11-30T16:59:13.699065+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5877,7 +5877,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:17.592389+00:00",
+        "retrievedAt": "2026-11-30T16:59:15.615024+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -5958,7 +5958,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:03:18.705758+00:00",
+        "retrievedAt": "2026-11-30T16:59:16.296066+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6362,7 +6362,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:00.530302+00:00",
+        "retrievedAt": "2026-11-30T17:00:00.754073+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6521,7 +6521,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:02.392103+00:00",
+        "retrievedAt": "2026-11-30T17:00:02.856373+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6608,7 +6608,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:03.215786+00:00",
+        "retrievedAt": "2026-11-30T17:00:03.543738+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6664,7 +6664,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:05.143750+00:00",
+        "retrievedAt": "2026-11-30T17:00:05.424510+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6720,7 +6720,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:06.931328+00:00",
+        "retrievedAt": "2026-11-30T17:00:07.202560+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6830,7 +6830,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:07.823840+00:00",
+        "retrievedAt": "2026-11-30T17:00:08.104020+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6907,7 +6907,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:10.296860+00:00",
+        "retrievedAt": "2026-11-30T17:00:10.139666+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -6977,7 +6977,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:12.207032+00:00",
+        "retrievedAt": "2026-11-30T17:00:12.068200+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7033,7 +7033,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:14.468942+00:00",
+        "retrievedAt": "2026-11-30T17:00:15.320052+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7096,7 +7096,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:04:16.230326+00:00",
+        "retrievedAt": "2026-11-30T17:00:17.017648+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7159,7 +7159,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:02.181027+00:00",
+        "retrievedAt": "2026-11-30T17:01:02.175238+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7290,7 +7290,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:03.914929+00:00",
+        "retrievedAt": "2026-11-30T17:01:03.664159+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7346,7 +7346,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:05.705236+00:00",
+        "retrievedAt": "2026-11-30T17:01:05.436032+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7416,7 +7416,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:07.840039+00:00",
+        "retrievedAt": "2026-11-30T17:01:07.397041+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7698,6 +7698,22 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya forbesii",
+          "title": "File:Cattleya forbesii - Curtis' 60 (N.S. 7) pl. 3265 (1833).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cattleya_forbesii_-_Curtis%27_60_%28N.S._7%29_pl._3265_%281833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cattleya_forbesii_-_Curtis%27_60_%28N.S._7%29_pl._3265_%281833%29.jpg/1280px-Cattleya_forbesii_-_Curtis%27_60_%28N.S._7%29_pl._3265_%281833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_forbesii_-_Curtis%27_60_(N.S._7)_pl._3265_(1833).jpg",
+          "creator": "W. J. H. (= William Jackson Hooker) (1817-1892) del., Swan sc.",
+          "credit": "\"Curtis's Botanical Magazine\" vol. 60 (N.S. 7) pl. 3262 ( http://botanicus.org/page/481310 )",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Illustration of Cattleya forbesii",
+          "width": 2013,
+          "height": 3337,
+          "mime": "image/jpeg"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "scientificName": "Cattleya forbesii",
           "title": "File:Cattleya forbesii 02.jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cattleya_forbesii_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cattleya_forbesii_02.jpg/1280px-Cattleya_forbesii_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7710,22 +7726,6 @@
           "width": 3024,
           "height": 4032,
           "mime": "image/jpeg"
-        },
-        {
-          "source": "Wikimedia Commons",
-          "scientificName": "Cattleya forbesii",
-          "title": "File:Cattleya forbesii Orchi 2012-09-14 006.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Cattleya_forbesii_Orchi_2012-09-14_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cattleya_forbesii_Orchi_2012-09-14_006.jpg/1280px-Cattleya_forbesii_Orchi_2012-09-14_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_forbesii_Orchi_2012-09-14_006.jpg",
-          "creator": "Orchi",
-          "credit": "Self-photographed",
-          "licence": "CC BY-SA 3.0",
-          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "description": "Cattleya forbesii",
-          "width": 2000,
-          "height": 1400,
-          "mime": "image/jpeg"
         }
       ],
       "links": {
@@ -7736,7 +7736,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:10.968370+00:00",
+        "retrievedAt": "2026-11-30T17:01:09.220921+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7784,7 +7784,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:12.761422+00:00",
+        "retrievedAt": "2026-11-30T17:01:11.054299+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7901,7 +7901,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:18.082759+00:00",
+        "retrievedAt": "2026-11-30T17:01:12.078300+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7949,7 +7949,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:22.213686+00:00",
+        "retrievedAt": "2026-11-30T17:01:13.781532+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -7997,7 +7997,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:25.401059+00:00",
+        "retrievedAt": "2026-11-30T17:01:15.519986+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8121,7 +8121,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:05:26.930275+00:00",
+        "retrievedAt": "2026-11-30T17:01:17.095370+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8191,7 +8191,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:02.956548+00:00",
+        "retrievedAt": "2026-11-30T17:02:02.227299+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8294,7 +8294,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:04.471059+00:00",
+        "retrievedAt": "2026-11-30T17:02:03.785371+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8413,7 +8413,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:06.679915+00:00",
+        "retrievedAt": "2026-11-30T17:02:05.621900+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8504,7 +8504,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:08.601309+00:00",
+        "retrievedAt": "2026-11-30T17:02:07.438378+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8612,7 +8612,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:09.982855+00:00",
+        "retrievedAt": "2026-11-30T17:02:08.435007+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8660,7 +8660,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:11.932885+00:00",
+        "retrievedAt": "2026-11-30T17:02:10.334757+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8770,7 +8770,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:13.891924+00:00",
+        "retrievedAt": "2026-11-30T17:02:11.724542+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8826,7 +8826,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:15.839116+00:00",
+        "retrievedAt": "2026-11-30T17:02:13.932416+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8882,7 +8882,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:17.640864+00:00",
+        "retrievedAt": "2026-11-30T17:02:15.872996+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -8945,7 +8945,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:06:19.473041+00:00",
+        "retrievedAt": "2026-11-30T17:02:17.586463+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9066,6 +9066,22 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya guttata",
+          "title": "File:An orchid (Cattleya guttata); flowers, leafy stem and petal. Wellcome V0044493.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/An_orchid_%28Cattleya_guttata%29%3B_flowers%2C_leafy_stem_and_petal._Wellcome_V0044493.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/An_orchid_%28Cattleya_guttata%29%3B_flowers%2C_leafy_stem_and_petal._Wellcome_V0044493.jpg/1280px-An_orchid_%28Cattleya_guttata%29%3B_flowers%2C_leafy_stem_and_petal._Wellcome_V0044493.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_orchid_(Cattleya_guttata);_flowers,_leafy_stem_and_petal._Wellcome_V0044493.jpg",
+          "creator": null,
+          "credit": "https://wellcomeimages.org/indexplus/obf_images/3c/8b/9c31ddcc2bdc3201fb32e4977325.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0044493.html Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/ppyykjyt CC-BY-4.0",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "An orchid (Cattleya guttata): flowers, leafy stem and petal. Coloured etching by G. Barclay, c. 1842, after Miss Drake. Iconographic Collections Keywords: George Barclay; S. A. Drake",
+          "width": 2286,
+          "height": 3318,
+          "mime": "image/jpeg"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "scientificName": "Cattleya guttata",
           "title": "File:Cattleya guttata (Brazil) Lindl., Edwards's Bot. Reg. 17- t. 1406 (1831) (24491178747).jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2824491178747%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2824491178747%29.jpg/1280px-Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2824491178747%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9078,22 +9094,6 @@
           "width": 7360,
           "height": 4912,
           "mime": "image/jpeg"
-        },
-        {
-          "source": "Wikimedia Commons",
-          "scientificName": "Cattleya guttata",
-          "title": "File:Cattleya guttata (Brazil) Lindl., Edwards's Bot. Reg. 17- t. 1406 (1831) (39325900872).jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2839325900872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2839325900872%29.jpg/1280px-Cattleya_guttata_%28Brazil%29_Lindl.%2C_Edwards%27s_Bot._Reg._17-_t._1406_%281831%29_%2839325900872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_guttata_(Brazil)_Lindl.,_Edwards%27s_Bot._Reg._17-_t._1406_(1831)_(39325900872).jpg",
-          "creator": "snotch from Sapporo, Hokkaido, Japan",
-          "credit": "Cattleya guttata (Brazil) Lindl., Edwards's Bot. Reg. 17: t. 1406 (1831)",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-          "description": "Cattleya guttata",
-          "width": 7162,
-          "height": 4780,
-          "mime": "image/jpeg"
         }
       ],
       "links": {
@@ -9104,7 +9104,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:00.693007+00:00",
+        "retrievedAt": "2026-11-30T17:03:01.063068+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9160,7 +9160,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:03.084694+00:00",
+        "retrievedAt": "2026-11-30T17:03:06.150257+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9234,17 +9234,17 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya hardyana",
-          "title": "File:Cattleya hardyana 'Juanambu' Swan in Gard. Chron.- n.s.- 24- 206 (1885) 20251103 130040.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130040.jpg/1280px-Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_(1885)_20251103_130040.jpg",
+          "title": "File:Cattleya hardyana 'Juanambu' Swan in Gard. Chron.- n.s.- 24- 206 (1885) 20251103 130527.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130527.jpg/1280px-Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_%281885%29_20251103_130527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_hardyana_%27Juanambu%27_Swan_in_Gard._Chron.-_n.s.-_24-_206_(1885)_20251103_130527.jpg",
           "creator": "Motohiro Sunouchi",
           "credit": "Own work",
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
           "description": "Plant derived from Colombia Taxonomy Family ラン科 Orchidaceae Subfamily セッコク亜科 Epidendroideae Tribe エピデンドラム連 Epidendreae Subtribe Laeliinae Genus カトレア属 Cattleya .mw-parser-output .smallcaps{font-variant:small-caps} Lindl. Distribution Colombia Lifeform Pseudobulbous epiphyte Synonyms Heterotypic synonyms Cattleya massaiana R.Warner & B.S.Williams in Orchid Album 8: t. 362 (1889) Cattleya statteriana Rolfe in Roy. Hort. Soc. Lond. Rep. Conf. Genetics 1906: 238 (1907)",
-          "width": 15614,
-          "height": 10409,
+          "width": 15800,
+          "height": 10533,
           "mime": "image/jpeg"
         }
       ],
@@ -9256,7 +9256,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:04.343246+00:00",
+        "retrievedAt": "2026-11-30T17:03:07.548529+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9312,7 +9312,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:06.317269+00:00",
+        "retrievedAt": "2026-11-30T17:03:09.245077+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9499,7 +9499,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:07.665515+00:00",
+        "retrievedAt": "2026-11-30T17:03:10.621831+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9700,7 +9700,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:09.320417+00:00",
+        "retrievedAt": "2026-11-30T17:03:11.823129+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9756,7 +9756,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:11.313088+00:00",
+        "retrievedAt": "2026-11-30T17:03:13.702558+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9812,7 +9812,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:13.437798+00:00",
+        "retrievedAt": "2026-11-30T17:03:15.376718+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9868,7 +9868,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:15.424048+00:00",
+        "retrievedAt": "2026-11-30T17:03:17.238202+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9924,7 +9924,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:07:17.251998+00:00",
+        "retrievedAt": "2026-11-30T17:03:18.978058+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -9972,7 +9972,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:02.544135+00:00",
+        "retrievedAt": "2026-11-30T17:04:02.334549+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10049,7 +10049,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:04.865360+00:00",
+        "retrievedAt": "2026-11-30T17:04:04.432991+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10119,7 +10119,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:06.797827+00:00",
+        "retrievedAt": "2026-11-30T17:04:06.429653+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10167,7 +10167,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:08.652519+00:00",
+        "retrievedAt": "2026-11-30T17:04:08.100678+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10241,17 +10241,17 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya hybrida",
-          "title": "File:Orchideje v Troji, Cattleya hybrida, 05.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Orchideje_v_Troji%2C_Cattleya_hybrida%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Orchideje_v_Troji%2C_Cattleya_hybrida%2C_05.jpg/1280px-Orchideje_v_Troji%2C_Cattleya_hybrida%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orchideje_v_Troji,_Cattleya_hybrida,_05.jpg",
+          "title": "File:Orchideje v Troji, Cattleya hybrida, 04.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Orchideje_v_Troji%2C_Cattleya_hybrida%2C_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Orchideje_v_Troji%2C_Cattleya_hybrida%2C_04.jpg/1280px-Orchideje_v_Troji%2C_Cattleya_hybrida%2C_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orchideje_v_Troji,_Cattleya_hybrida,_04.jpg",
           "creator": "Honza Groh ( Jagro )",
           "credit": "Own work",
           "licence": "CC BY-SA 3.0",
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "description": "Phalaenopsis cultivars, exhibiton of orchids, Fata Morgana greenhouse, Prague Botanic Garden",
-          "width": 5044,
-          "height": 3363,
+          "width": 5184,
+          "height": 3456,
           "mime": "image/jpeg"
         }
       ],
@@ -10263,7 +10263,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:09.921664+00:00",
+        "retrievedAt": "2026-11-30T17:04:08.962330+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10311,7 +10311,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:11.880546+00:00",
+        "retrievedAt": "2026-11-30T17:04:10.758385+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10579,6 +10579,22 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya intermedia",
+          "title": "File:Cattleya intermedia 'Paraty' Graham ex Hook., Bot. Mag. 55 t. 2851 (1828) (50145437523).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850145437523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850145437523%29.jpg/1280px-Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850145437523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.,_Bot._Mag._55_t._2851_(1828)_(50145437523).jpg",
+          "creator": "sunoochi",
+          "credit": "Cattleya intermedia 'Paraty' Graham ex Hook., Bot. Mag. 55: t. 2851 (1828)",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "[Paraty, Brazil / ブラジルパラチ] SUBGENUS Intermediae .mw-parser-output .smallcaps{font-variant:small-caps} Withner , Cattleyas & Relatives 1: 21 (1988). (1988). Distribution: SE. & S. Brazil to Uruguay (84 BZL BZS 85 PAR URU) Lifeform: Pseudobulb geophyte or epiphyte Homotypic synonyms Epidendrum intermedium ( Graham ex Hook. ) Rchb.f. in W.G.Walpers , Ann. Bot. Syst. 6: 318 (1861). Heterotypic synonyms Epidendrum canaliculatum Vell. , Fl. Flumin. 9: t. 10 (1831). Cattleya intermedia var. pallida Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya maritima Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya ovata Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya intermedia var. angustifolia Hook. , Bot. Mag. 66: t. 3711 (1839). Cattleya intermedia var. variegata Hook. , Bot. Mag. 70: t. 4085 (1844). Cattleya amethystina C.Morren , Ann. Soc. Roy. Agric. Gand 4: 217 (1848). Cattleya loddigesii var. amethystina C.Morren ex Lem. , Jard. Fleur. 4: t. 379 (1853). Cattleya lindleyana Rchb.f. , Berliner Allg. Gartenzeitung 1857: 118 (1857). Cattleya amabilis B.S.Williams , Orch.-Grow. Man., ed. 2: 63 (1862). Bletia lindleyana ( Rchb.f. ) Rchb.f. , Xenia Orchid. 2: 65 (1863). Cattleya intermedia var. macrochila Barb.Rodr. , Gen. Spec. Orchid. 1: 71 (1877). Cattleya intermedia var. superba F.Buyss. , L'orchidophile; Traité Théor. & Prat.: 239 (1878). Laelia lindleyana ( Rchb.f. ) G.Nicholson , Ill. Dict. Gard. 2: 229 (1886). Cattleya gibeziae L.Linden & Rodigas , Lindenia 3: 77 (1887). Cattleya intermedia var. gibeziae ( L.Linden & Rodigas ) L.Linden & Rodigas , Lindenia 3: 77 (1887). Cattleya intermedia var. parthenia Rchb.f. , Gard. Chron., ser. 3, 4: 178 (1888). Cattleya aquinii Barb.Rodr. , Pl. Jard. Rio de Janeiro 1: 23 (1891). Cattleya intermedia var. punctatissima Sander , Reichenbachiana 1(2): 51 (1892). Cattleya intermedia var. amethystina ( C.Morren ex L em. ) Fowlie , Braz. Bifol. Cattleyas: 112 (1977). Cattleya intermedia f. parthenia ( Rchb.f. ) F.Barros & J.A.N.Bat. , Orquidologia Sul-Amer.: 101 (2004). Cattleya intermedia f. amethystina ( C.Morren ) M.Wolff & O.Gruss , Orchid. Atlas: 61 (2007).",
+          "width": 5220,
+          "height": 7830,
+          "mime": "image/jpeg"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "scientificName": "Cattleya intermedia",
           "title": "File:Cattleya intermedia 'Paraty' Graham ex Hook., Bot. Mag. 55 t. 2851 (1828) (50146216837).jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146216837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146216837%29.jpg/1280px-Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146216837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -10591,22 +10607,6 @@
           "width": 8119,
           "height": 5413,
           "mime": "image/jpeg"
-        },
-        {
-          "source": "Wikimedia Commons",
-          "scientificName": "Cattleya intermedia",
-          "title": "File:Cattleya intermedia 'Paraty' Graham ex Hook., Bot. Mag. 55 t. 2851 (1828) (50146225487).jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146225487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146225487%29.jpg/1280px-Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.%2C_Bot._Mag._55_t._2851_%281828%29_%2850146225487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_intermedia_%27Paraty%27_Graham_ex_Hook.,_Bot._Mag._55_t._2851_(1828)_(50146225487).jpg",
-          "creator": "sunoochi",
-          "credit": "Cattleya intermedia 'Paraty' Graham ex Hook., Bot. Mag. 55: t. 2851 (1828)",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-          "description": "[Paraty, Brazil / ブラジルパラチ] SUBGENUS Intermediae .mw-parser-output .smallcaps{font-variant:small-caps} Withner , Cattleyas & Relatives 1: 21 (1988). (1988). Distribution: SE. & S. Brazil to Uruguay (84 BZL BZS 85 PAR URU) Lifeform: Pseudobulb geophyte or epiphyte Homotypic synonyms Epidendrum intermedium ( Graham ex Hook. ) Rchb.f. in W.G.Walpers , Ann. Bot. Syst. 6: 318 (1861). Heterotypic synonyms Epidendrum canaliculatum Vell. , Fl. Flumin. 9: t. 10 (1831). Cattleya intermedia var. pallida Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya maritima Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya ovata Lindl. , Edwards's Bot. Reg. 22: t. 1919 (1836). Cattleya intermedia var. angustifolia Hook. , Bot. Mag. 66: t. 3711 (1839). Cattleya intermedia var. variegata Hook. , Bot. Mag. 70: t. 4085 (1844). Cattleya amethystina C.Morren , Ann. Soc. Roy. Agric. Gand 4: 217 (1848). Cattleya loddigesii var. amethystina C.Morren ex Lem. , Jard. Fleur. 4: t. 379 (1853). Cattleya lindleyana Rchb.f. , Berliner Allg. Gartenzeitung 1857: 118 (1857). Cattleya amabilis B.S.Williams , Orch.-Grow. Man., ed. 2: 63 (1862). Bletia lindleyana ( Rchb.f. ) Rchb.f. , Xenia Orchid. 2: 65 (1863). Cattleya intermedia var. macrochila Barb.Rodr. , Gen. Spec. Orchid. 1: 71 (1877). Cattleya intermedia var. superba F.Buyss. , L'orchidophile; Traité Théor. & Prat.: 239 (1878). Laelia lindleyana ( Rchb.f. ) G.Nicholson , Ill. Dict. Gard. 2: 229 (1886). Cattleya gibeziae L.Linden & Rodigas , Lindenia 3: 77 (1887). Cattleya intermedia var. gibeziae ( L.Linden & Rodigas ) L.Linden & Rodigas , Lindenia 3: 77 (1887). Cattleya intermedia var. parthenia Rchb.f. , Gard. Chron., ser. 3, 4: 178 (1888). Cattleya aquinii Barb.Rodr. , Pl. Jard. Rio de Janeiro 1: 23 (1891). Cattleya intermedia var. punctatissima Sander , Reichenbachiana 1(2): 51 (1892). Cattleya intermedia var. amethystina ( C.Morren ex L em. ) Fowlie , Braz. Bifol. Cattleyas: 112 (1977). Cattleya intermedia f. parthenia ( Rchb.f. ) F.Barros & J.A.N.Bat. , Orquidologia Sul-Amer.: 101 (2004). Cattleya intermedia f. amethystina ( C.Morren ) M.Wolff & O.Gruss , Orchid. Atlas: 61 (2007).",
-          "width": 5120,
-          "height": 7680,
-          "mime": "image/jpeg"
         }
       ],
       "links": {
@@ -10617,7 +10617,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:13.960045+00:00",
+        "retrievedAt": "2026-11-30T17:04:12.343381+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10687,7 +10687,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:15.901400+00:00",
+        "retrievedAt": "2026-11-30T17:04:14.842397+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10782,7 +10782,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:17.365842+00:00",
+        "retrievedAt": "2026-11-30T17:04:16.573659+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -10960,7 +10960,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:08:18.455807+00:00",
+        "retrievedAt": "2026-11-30T17:04:17.345783+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11030,7 +11030,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:02.560127+00:00",
+        "retrievedAt": "2026-11-30T17:05:02.374645+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11078,7 +11078,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:05.116912+00:00",
+        "retrievedAt": "2026-11-30T17:05:04.466149+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11172,7 +11172,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:05.775641+00:00",
+        "retrievedAt": "2026-11-30T17:05:05.095567+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11220,7 +11220,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:07.690797+00:00",
+        "retrievedAt": "2026-11-30T17:05:07.043947+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11297,7 +11297,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:10.205282+00:00",
+        "retrievedAt": "2026-11-30T17:05:09.067847+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11353,7 +11353,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:12.081039+00:00",
+        "retrievedAt": "2026-11-30T17:05:11.491879+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11434,7 +11434,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:13.375771+00:00",
+        "retrievedAt": "2026-11-30T17:05:12.607422+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11490,7 +11490,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:15.294294+00:00",
+        "retrievedAt": "2026-11-30T17:05:14.321858+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11538,7 +11538,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:17.361765+00:00",
+        "retrievedAt": "2026-11-30T17:05:15.991271+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11655,7 +11655,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:09:19.753501+00:00",
+        "retrievedAt": "2026-11-30T17:05:17.870551+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11725,7 +11725,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:01.905563+00:00",
+        "retrievedAt": "2026-11-30T17:06:01.780524+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11773,7 +11773,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:04.548584+00:00",
+        "retrievedAt": "2026-11-30T17:06:04.428875+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11821,7 +11821,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:06.693572+00:00",
+        "retrievedAt": "2026-11-30T17:06:06.179028+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11902,7 +11902,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:07.605718+00:00",
+        "retrievedAt": "2026-11-30T17:06:07.211987+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -11979,7 +11979,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:09.606512+00:00",
+        "retrievedAt": "2026-11-30T17:06:08.953995+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12075,7 +12075,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:10.560806+00:00",
+        "retrievedAt": "2026-11-30T17:06:09.947639+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12123,7 +12123,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:12.437847+00:00",
+        "retrievedAt": "2026-11-30T17:06:12.123734+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12576,7 +12576,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:14.570552+00:00",
+        "retrievedAt": "2026-11-30T17:06:17.008952+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12639,7 +12639,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:17.410807+00:00",
+        "retrievedAt": "2026-11-30T17:06:18.713984+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12742,7 +12742,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:10:18.959615+00:00",
+        "retrievedAt": "2026-11-30T17:06:20.447203+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12826,7 +12826,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:02.204765+00:00",
+        "retrievedAt": "2026-11-30T17:07:02.342557+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12874,7 +12874,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:05.015254+00:00",
+        "retrievedAt": "2026-11-30T17:07:04.314645+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -12958,7 +12958,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:07.005409+00:00",
+        "retrievedAt": "2026-11-30T17:07:06.012128+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13035,7 +13035,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:09.533577+00:00",
+        "retrievedAt": "2026-11-30T17:07:08.067625+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13083,7 +13083,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:11.799726+00:00",
+        "retrievedAt": "2026-11-30T17:07:09.736304+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13261,7 +13261,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:12.917879+00:00",
+        "retrievedAt": "2026-11-30T17:07:10.736144+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13324,7 +13324,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:14.751611+00:00",
+        "retrievedAt": "2026-11-30T17:07:12.560259+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13445,6 +13445,22 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya loddigesii",
+          "title": "File:37 Cattleya loddigesii - John Lindley - Collectanea botanica (1821).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/37_Cattleya_loddigesii_-_John_Lindley_-_Collectanea_botanica_%281821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/37_Cattleya_loddigesii_-_John_Lindley_-_Collectanea_botanica_%281821%29.jpg/1280px-37_Cattleya_loddigesii_-_John_Lindley_-_Collectanea_botanica_%281821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:37_Cattleya_loddigesii_-_John_Lindley_-_Collectanea_botanica_(1821).jpg",
+          "creator": "John Lindley",
+          "credit": "Collectanea botanica or, figures and botanical illustrations of rare and curious exotic plants",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Cattleya loddigesii",
+          "width": 4360,
+          "height": 6594,
+          "mime": "image/jpeg"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "scientificName": "Cattleya loddigesii",
           "title": "File:Cattleya loddigesii.jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Cattleya_loddigesii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Cattleya_loddigesii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -13457,22 +13473,6 @@
           "width": 600,
           "height": 440,
           "mime": "image/jpeg"
-        },
-        {
-          "source": "Wikimedia Commons",
-          "scientificName": "Cattleya loddigesii",
-          "title": "File:Cattleya loddigesii 'Ponto Rosa' Lindl., Coll. Bot. t. 37 (1826) (25645154457).jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Cattleya_loddigesii_%27Ponto_Rosa%27_Lindl.%2C_Coll._Bot._t._37_%281826%29_%2825645154457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cattleya_loddigesii_%27Ponto_Rosa%27_Lindl.%2C_Coll._Bot._t._37_%281826%29_%2825645154457%29.jpg/1280px-Cattleya_loddigesii_%27Ponto_Rosa%27_Lindl.%2C_Coll._Bot._t._37_%281826%29_%2825645154457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_loddigesii_%27Ponto_Rosa%27_Lindl.,_Coll._Bot._t._37_(1826)_(25645154457).jpg",
-          "creator": "sunoochi from Sapporo, Hokkaido, Japan",
-          "credit": "Cattleya loddigesii 'Ponto Rosa' Lindl., Coll. Bot.: t. 37 (1826)",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-          "description": "Cattleya loddigesii 'Ponto Rosa' Lindl., Coll. Bot.: t. 37 (1826)",
-          "width": 7054,
-          "height": 4708,
-          "mime": "image/jpeg"
         }
       ],
       "links": {
@@ -13483,7 +13483,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:16.587425+00:00",
+        "retrievedAt": "2026-11-30T17:07:14.336737+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13605,7 +13605,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:17.419643+00:00",
+        "retrievedAt": "2026-11-30T17:07:15.374798+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13661,7 +13661,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:11:19.184798+00:00",
+        "retrievedAt": "2026-11-30T17:07:17.261596+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13709,7 +13709,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:02.437490+00:00",
+        "retrievedAt": "2026-11-30T17:08:02.375584+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13757,7 +13757,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:04.574740+00:00",
+        "retrievedAt": "2026-11-30T17:08:04.527250+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -13909,7 +13909,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:06.103288+00:00",
+        "retrievedAt": "2026-11-30T17:08:05.730605+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14012,7 +14012,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:07.295832+00:00",
+        "retrievedAt": "2026-11-30T17:08:07.135019+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14227,7 +14227,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:08.673796+00:00",
+        "retrievedAt": "2026-11-30T17:08:08.257745+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14407,7 +14407,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:10.205133+00:00",
+        "retrievedAt": "2026-11-30T17:08:09.972321+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14463,7 +14463,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:12.539612+00:00",
+        "retrievedAt": "2026-11-30T17:08:11.874595+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14511,7 +14511,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:14.343092+00:00",
+        "retrievedAt": "2026-11-30T17:08:13.630249+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14559,7 +14559,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:16.198491+00:00",
+        "retrievedAt": "2026-11-30T17:08:15.358146+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14657,7 +14657,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:12:18.599395+00:00",
+        "retrievedAt": "2026-11-30T17:08:17.672508+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14760,7 +14760,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:00.374693+00:00",
+        "retrievedAt": "2026-11-30T17:09:00.377365+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14823,7 +14823,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:02.735277+00:00",
+        "retrievedAt": "2026-11-30T17:09:02.716224+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14871,7 +14871,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:04.555521+00:00",
+        "retrievedAt": "2026-11-30T17:09:04.530767+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -14934,7 +14934,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:06.344837+00:00",
+        "retrievedAt": "2026-11-30T17:09:06.363054+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15086,7 +15086,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:08.111638+00:00",
+        "retrievedAt": "2026-11-30T17:09:08.477117+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15134,7 +15134,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:10.146747+00:00",
+        "retrievedAt": "2026-11-30T17:09:10.180933+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15349,7 +15349,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:12.900667+00:00",
+        "retrievedAt": "2026-11-30T17:09:12.442034+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15405,7 +15405,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:14.671329+00:00",
+        "retrievedAt": "2026-11-30T17:09:14.177932+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15501,7 +15501,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:15.340066+00:00",
+        "retrievedAt": "2026-11-30T17:09:14.980099+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15611,7 +15611,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:13:16.636835+00:00",
+        "retrievedAt": "2026-11-30T17:09:16.530617+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15667,7 +15667,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:01.648401+00:00",
+        "retrievedAt": "2026-11-30T17:10:02.469266+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15770,7 +15770,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:02.748196+00:00",
+        "retrievedAt": "2026-11-30T17:10:03.557825+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15818,7 +15818,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:04.936952+00:00",
+        "retrievedAt": "2026-11-30T17:10:05.508701+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15866,7 +15866,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:06.827044+00:00",
+        "retrievedAt": "2026-11-30T17:10:07.431998+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15914,7 +15914,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:09.039103+00:00",
+        "retrievedAt": "2026-11-30T17:10:09.332141+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -15962,7 +15962,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:11.109615+00:00",
+        "retrievedAt": "2026-11-30T17:10:11.004436+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16010,7 +16010,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:12.831639+00:00",
+        "retrievedAt": "2026-11-30T17:10:12.792031+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16066,7 +16066,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:14.962128+00:00",
+        "retrievedAt": "2026-11-30T17:10:14.455350+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16147,7 +16147,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:15.992669+00:00",
+        "retrievedAt": "2026-11-30T17:10:15.359934+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16625,22 +16625,6 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya mossiae",
-          "title": "File:A and B Larsen orchids - Cattleya mossiae x intermedia Aquinii DSCN0754.JPG",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0754.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0754.JPG/1280px-A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0754.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0754.JPG",
-          "creator": "Arne and Bent Larsen, Haarby, Denmark",
-          "credit": "Orchid collection of Arne and Bent Larsen, original filename: 'orc-cattleya/Cattleya mossiae x intermedia Aquinii DSCN0754.JPG'",
-          "licence": "CC BY-SA 2.5 dk",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/dk/deed.en",
-          "description": "Cattleya mossiae x intermedia Aquinii",
-          "width": 2048,
-          "height": 1536,
-          "mime": "image/jpeg"
-        },
-        {
-          "source": "Wikimedia Commons",
-          "scientificName": "Cattleya mossiae",
           "title": "File:A and B Larsen orchids - Cattleya mossiae x intermedia Aquinii DSCN0756.JPG",
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0756.JPG/1280px-A_and_B_Larsen_orchids_-_Cattleya_mossiae_x_intermedia_Aquinii_DSCN0756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16653,6 +16637,22 @@
           "width": 2048,
           "height": 1536,
           "mime": "image/jpeg"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "scientificName": "Cattleya mossiae",
+          "title": "File:Cattleya mossiae (26602168637).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cattleya_mossiae_%2826602168637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cattleya_mossiae_%2826602168637%29.jpg/1280px-Cattleya_mossiae_%2826602168637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_mossiae_(26602168637).jpg",
+          "creator": "sunoochi from Sapporo, Hokkaido, Japan",
+          "credit": "[Venezuela] Cattleya mossiae '#17' C.Parker ex Hook., Bot. Mag. 65: t. 3669 (1838)",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "SUBGENUS Cattleya SECTION Cattleya Lindley Distribution: N. Venezuela 82 VEN Found in [Southern America] Northern South America Venezuela Homotypic Synonyms: Cattleya labiata var. mossiae (C.Parker ex Hook.) Lindl., Edwards's Bot. Reg. 26: t. 58 (1840). Epidendrum labiatum var. mossiae (C.Parker ex Hook.) Rchb.f., Xenia Orchid. 2: 30 (1862). Heterotypic Synonyms: Cattleya wageneri Rchb.f., Bonplandia (Hannover) 2: 21 (1854). Cattleya labiata var. reineckeana Rchb.f., Bonplandia (Hannover) 4: 327 (1856). Cattleya reineckiana Rchb.f., Bonplandia (Hannover) 4: 237 (1856). Cattleya edithiana B.S.Williams, Orch.-Grow. Man., ed. 2: 70 (1862). Cattleya mcmorlandii B.S.Williams, Orch.-Grow. Man., ed. 2: 74 (1862). Epidendrum labiatum var. reineckeanum (Rchb.f.) Rchb.f., Xenia Orchid. 2: 30 (1862). Epidendrum labiatum var. wageneri (Rchb.f.) Rchb.f., Xenia Orchid. 2: 30 (1862). Cattleya mossiae var. mcmorlandii (B.S.Williams) B.S.Williams, Garden (London, 1871-1927) 5: 494 (1874). Cattleya carrierei Houllet, Rev. Hort. (Paris) 48: 250 (1876). Cattleya mossiae var. hardyana B.S.Williams & T.Moore, Orchid Album 3: t. 125 (1884). Cattleya mossiae var. reineckeana Rchb.f. ex O'Brien, Gard. Chron., n.s., 22: 173 (1884). Cattleya mossiae var. alexandrae B.S.Williams, Orch.-Grow. Man., ed. 6: 192 (1885). Cattleya mossiae var. arnoldiana B.S.Williams, Orch.-Grow. Man., ed. 6: 192 (1885). Cattleya mossiae var. kermesiana-marginata B.S.Williams, Orch.-Grow. Man., ed. 6: 194 (1885). Cattleya mossiae var. magnifica B.S.Williams, Orch.-Grow. Man., ed. 6: 194 (1885). Cattleya mossiae var. majestica B.S.Williams, Orch.-Grow. Man., ed. 6: 195 (1885). Cattleya splendidissima auct., Gard. Chron., n.s., 26: 10 (1886). Cattleya frithii H.J.Veitch, Gard. Chron., ser. 3, 5: 8 (1889), nom. nud. Cattleya mossiae var. decora B.S.Williams, Orchid Album 9: t. 421 (1891). Cattleya aliciae L.Linden, Lindenia 11: 31 (1895). Cattleya mossiae var. germinyana Cogn. & A.Gooss., Dict. Icon. Orchid., Cattleya: t. 9C (1898). Cattleya mossiae var. coerulea Cogn. in C.A.Cogniaux & A.P.G.Goossens, Dict. Icon. Orchid., Cattleya: t. 9E (1899). Cattleya mossiae var. variabilis Cogn. & A.Gooss., Dict. Icon. Orchid., Cattleya: t. 9F (1903). Cattleya mossiae var. beyrodtiana Schltr., Orchis 7: 68 (1913). Cattleya mossiae var. wageneri Braem, Cattleya Unifoliate Cattleyas: 65 (1986), no basionym page. Cattleya mossiae f. coerulea (Cogn.) M.Wolff & O.Gruss, Orchid. Atlas: 66 (2007). Cattleya mossiae f. reineckeana (Rchb.f. ex O'Brien) M.Wolff & O.Gruss, Orchid. Atlas: 66 (2007). Cattleya mossiae f. wageneri (Rchb.f.) M.Wolff & O.Gruss, Orchid. Atlas: 66 (2007).",
+          "width": 7360,
+          "height": 4912,
+          "mime": "image/jpeg"
         }
       ],
       "links": {
@@ -16663,7 +16663,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:14:18.741605+00:00",
+        "retrievedAt": "2026-11-30T17:10:17.617120+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16711,7 +16711,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:01.840781+00:00",
+        "retrievedAt": "2026-11-30T17:11:01.588300+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16781,7 +16781,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:04.009803+00:00",
+        "retrievedAt": "2026-11-30T17:11:03.701705+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16891,7 +16891,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:05.366967+00:00",
+        "retrievedAt": "2026-11-30T17:11:05.059474+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -16954,7 +16954,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:07.125349+00:00",
+        "retrievedAt": "2026-11-30T17:11:06.755160+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17010,7 +17010,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:08.931194+00:00",
+        "retrievedAt": "2026-11-30T17:11:08.607599+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17066,7 +17066,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:11.224082+00:00",
+        "retrievedAt": "2026-11-30T17:11:10.685278+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17183,7 +17183,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:12.794311+00:00",
+        "retrievedAt": "2026-11-30T17:11:12.266256+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17253,7 +17253,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:14.622825+00:00",
+        "retrievedAt": "2026-11-30T17:11:14.141678+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17309,7 +17309,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:16.690531+00:00",
+        "retrievedAt": "2026-11-30T17:11:15.978542+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17365,7 +17365,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:15:18.672488+00:00",
+        "retrievedAt": "2026-11-30T17:11:17.635006+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17421,7 +17421,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:01.599000+00:00",
+        "retrievedAt": "2026-11-30T17:12:01.806758+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17477,7 +17477,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:04.494889+00:00",
+        "retrievedAt": "2026-11-30T17:12:04.239638+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17635,17 +17635,17 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya nobilior",
-          "title": "File:Cattleya nobilior fma. amaliae 2412 Rchb.f. in Ill. Hort. 30- t. 485 (1883) 20260722 182142.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182142.jpg/1280px-Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_(1883)_20260722_182142.jpg",
+          "title": "File:Cattleya nobilior fma. amaliae 2412 Rchb.f. in Ill. Hort. 30- t. 485 (1883) 20260722 182255.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182255.jpg/1280px-Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_%281883%29_20260722_182255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_nobilior_fma._amaliae_2412_Rchb.f._in_Ill._Hort._30-_t._485_(1883)_20260722_182255.jpg",
           "creator": "Motohiro Sunouchi",
           "credit": "Own work",
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
           "description": "Plant derived from Tocantins, Brazil Taxonomy Family ラン科 Orchidaceae Subfamily セッコク亜科 Epidendroideae Tribe エピデンドラム連 Epidendreae Subtribe Laeliinae Genus カトレア属 Cattleya Distribution Brazil to Bolivia Lifeform Pseudobulbous epiphyte Synonyms Homotypic synonyms Cattleya walkeriana var. nobilior ( .mw-parser-output .smallcaps{font-variant:small-caps} Rchb.f. ) A.H.Kent in Man. Orchid. Pl. 2: 50 (1887) Heterotypic synonyms Cattleya nobilior var. alba L.C.Menezes in Orquidário 15: 16 (2001) Cattleya nobilior f. alba ( L.C.Menezes ) F.Barros & J.A.N.Bat. in Orquidologia Sul-Amer.: 102 (2004) Cattleya nobilior var. amaliae Pabst in Bradea 2: 229 (1978) Cattleya nobilior f. amaliae ( Pabst ) M.Wolff & O.Gruss in Orchid. Atlas: 66 (2007) Cattleya nobilior var. hugueneyi L.Linden & Rodigas in Lindenia 1: 15 (1885) Cattleya nobilior f. hugueneyi ( L.Linden & Rodigas ) M.Wolff & O.Gruss in Orchid. Atlas: 66 (2007)",
-          "width": 15862,
-          "height": 10575,
+          "width": 15925,
+          "height": 10617,
           "mime": "image/jpeg"
         }
       ],
@@ -17657,7 +17657,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:06.228094+00:00",
+        "retrievedAt": "2026-11-30T17:12:06.157605+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17713,7 +17713,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:08.389723+00:00",
+        "retrievedAt": "2026-11-30T17:12:07.885992+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17783,7 +17783,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:10.530539+00:00",
+        "retrievedAt": "2026-11-30T17:12:09.623303+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17839,7 +17839,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:12.552763+00:00",
+        "retrievedAt": "2026-11-30T17:12:11.687643+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17942,7 +17942,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:13.887717+00:00",
+        "retrievedAt": "2026-11-30T17:12:12.677082+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -17990,7 +17990,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:15.808181+00:00",
+        "retrievedAt": "2026-11-30T17:12:14.528828+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18053,7 +18053,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:17.591955+00:00",
+        "retrievedAt": "2026-11-30T17:12:16.287198+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18109,7 +18109,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:16:19.361256+00:00",
+        "retrievedAt": "2026-11-30T17:12:18.005850+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18179,7 +18179,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:02.419276+00:00",
+        "retrievedAt": "2026-11-30T17:13:02.345848+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18303,7 +18303,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:04.037730+00:00",
+        "retrievedAt": "2026-11-30T17:13:03.877748+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18476,7 +18476,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:05.838083+00:00",
+        "retrievedAt": "2026-11-30T17:13:05.060175+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18579,7 +18579,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:06.788577+00:00",
+        "retrievedAt": "2026-11-30T17:13:05.719735+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18627,7 +18627,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:08.517956+00:00",
+        "retrievedAt": "2026-11-30T17:13:07.435975+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18675,7 +18675,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:10.346749+00:00",
+        "retrievedAt": "2026-11-30T17:13:09.627960+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18731,7 +18731,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:12.439692+00:00",
+        "retrievedAt": "2026-11-30T17:13:11.582052+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18779,7 +18779,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:14.343111+00:00",
+        "retrievedAt": "2026-11-30T17:13:13.361538+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18835,7 +18835,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:16.171109+00:00",
+        "retrievedAt": "2026-11-30T17:13:15.215726+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18883,7 +18883,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:17:17.982119+00:00",
+        "retrievedAt": "2026-11-30T17:13:17.132392+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -18960,7 +18960,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:01.989659+00:00",
+        "retrievedAt": "2026-11-30T17:14:01.984519+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19084,7 +19084,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:04.398955+00:00",
+        "retrievedAt": "2026-11-30T17:14:04.008377+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19140,7 +19140,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:06.392288+00:00",
+        "retrievedAt": "2026-11-30T17:14:05.833449+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19271,7 +19271,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:07.866251+00:00",
+        "retrievedAt": "2026-11-30T17:14:07.346394+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19341,7 +19341,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:09.714249+00:00",
+        "retrievedAt": "2026-11-30T17:14:09.155012+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19521,7 +19521,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:11.904686+00:00",
+        "retrievedAt": "2026-11-30T17:14:10.951365+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19799,7 +19799,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:13.727909+00:00",
+        "retrievedAt": "2026-11-30T17:14:12.745302+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -19923,7 +19923,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:14.871668+00:00",
+        "retrievedAt": "2026-11-30T17:14:14.083766+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20040,7 +20040,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:16.477871+00:00",
+        "retrievedAt": "2026-11-30T17:14:15.489838+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20088,7 +20088,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:18:18.304552+00:00",
+        "retrievedAt": "2026-11-30T17:14:17.173363+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20151,7 +20151,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:02.436932+00:00",
+        "retrievedAt": "2026-11-30T17:15:02.612790+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20199,7 +20199,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:04.538415+00:00",
+        "retrievedAt": "2026-11-30T17:15:04.575279+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20287,17 +20287,17 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya reginae",
-          "title": "File:Cattleya reginae (Pabst) Van den Berg, Neodiversity 3 11 (2008) (50191428462).jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191428462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191428462%29.jpg/1280px-Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191428462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_reginae_(Pabst)_Van_den_Berg,_Neodiversity_3_11_(2008)_(50191428462).jpg",
+          "title": "File:Cattleya reginae (Pabst) Van den Berg, Neodiversity 3 11 (2008) (50191383301).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191383301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191383301%29.jpg/1280px-Cattleya_reginae_%28Pabst%29_Van_den_Berg%2C_Neodiversity_3_11_%282008%29_%2850191383301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_reginae_(Pabst)_Van_den_Berg,_Neodiversity_3_11_(2008)_(50191383301).jpg",
           "creator": "sunoochi",
           "credit": "Cattleya reginae (Pabst) Van den Berg, Neodiversity 3: 11 (2008)",
           "licence": "CC BY 2.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
           "description": "[Minas Gerais, Brazil / ブラジルミナスジェライス] SUBGENUS Cattleya SECTION Crispae ( .mw-parser-output .smallcaps{font-variant:small-caps} Pfitzer ) Van den Berg , Phytotaxa 186(2): 78 (2014). SERIES Parviflorae ( Lindl. ) Van den Berg , Phytotaxa 186(2): 82 (2014). Distribution: Brazil (Minas Gerais: Serra da Caraça) (84 BZL) Lifeform: Pseudobulb epiphyte Basionym Laelia reginae Pabst , Bradea 2: 24 (1975). Homotypic synonyms Sophronitis reginae ( Pabst ) Van den Berg & M.W.Chase , Lindleyana 15: 118 (2000). Hoffmannseggella reginae ( Pabst ) V.P.Castro & Chiron , Richardiana 2: 23 (2002).",
-          "width": 5130,
-          "height": 7695,
+          "width": 7753,
+          "height": 5169,
           "mime": "image/jpeg"
         }
       ],
@@ -20309,7 +20309,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:05.777668+00:00",
+        "retrievedAt": "2026-11-30T17:15:06.228365+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20357,7 +20357,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:07.768283+00:00",
+        "retrievedAt": "2026-11-30T17:15:07.863810+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20405,7 +20405,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:09.530488+00:00",
+        "retrievedAt": "2026-11-30T17:15:09.520472+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20486,7 +20486,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:10.893204+00:00",
+        "retrievedAt": "2026-11-30T17:15:10.627311+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20556,7 +20556,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:12.792722+00:00",
+        "retrievedAt": "2026-11-30T17:15:12.344994+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20637,7 +20637,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:14.008758+00:00",
+        "retrievedAt": "2026-11-30T17:15:13.198538+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20685,7 +20685,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:16.041815+00:00",
+        "retrievedAt": "2026-11-30T17:15:14.940702+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20802,7 +20802,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:19:18.112500+00:00",
+        "retrievedAt": "2026-11-30T17:15:16.314808+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20858,7 +20858,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:02.249299+00:00",
+        "retrievedAt": "2026-11-30T17:16:02.293280+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20906,7 +20906,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:04.373084+00:00",
+        "retrievedAt": "2026-11-30T17:16:04.511276+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -20983,7 +20983,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:06.673429+00:00",
+        "retrievedAt": "2026-11-30T17:16:06.649692+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21121,7 +21121,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:08.652455+00:00",
+        "retrievedAt": "2026-11-30T17:16:08.007250+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21238,7 +21238,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:10.333133+00:00",
+        "retrievedAt": "2026-11-30T17:16:09.359616+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21348,7 +21348,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:11.987441+00:00",
+        "retrievedAt": "2026-11-30T17:16:11.028023+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21396,7 +21396,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:14.648022+00:00",
+        "retrievedAt": "2026-11-30T17:16:12.750642+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21444,7 +21444,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:16.511158+00:00",
+        "retrievedAt": "2026-11-30T17:16:14.518216+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21492,7 +21492,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:18.593590+00:00",
+        "retrievedAt": "2026-11-30T17:16:16.711015+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21540,7 +21540,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:20:20.412207+00:00",
+        "retrievedAt": "2026-11-30T17:16:18.748304+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21610,7 +21610,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:02.326676+00:00",
+        "retrievedAt": "2026-11-30T17:17:01.684042+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21658,7 +21658,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:04.431764+00:00",
+        "retrievedAt": "2026-11-30T17:17:03.784004+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21803,7 +21803,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:05.482004+00:00",
+        "retrievedAt": "2026-11-30T17:17:05.532315+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21884,7 +21884,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:06.353745+00:00",
+        "retrievedAt": "2026-11-30T17:17:06.631264+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21932,7 +21932,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:08.635056+00:00",
+        "retrievedAt": "2026-11-30T17:17:08.296345+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -21980,7 +21980,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:10.544808+00:00",
+        "retrievedAt": "2026-11-30T17:17:10.057526+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22061,7 +22061,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:11.977258+00:00",
+        "retrievedAt": "2026-11-30T17:17:11.413648+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22234,7 +22234,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:13.717286+00:00",
+        "retrievedAt": "2026-11-30T17:17:13.297614+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22290,7 +22290,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:15.436029+00:00",
+        "retrievedAt": "2026-11-30T17:17:15.043244+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22371,7 +22371,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:21:16.538124+00:00",
+        "retrievedAt": "2026-11-30T17:17:16.095230+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22434,7 +22434,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:02.053237+00:00",
+        "retrievedAt": "2026-11-30T17:18:02.164584+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22504,7 +22504,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:04.260753+00:00",
+        "retrievedAt": "2026-11-30T17:18:04.224077+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22782,7 +22782,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:05.919785+00:00",
+        "retrievedAt": "2026-11-30T17:18:05.851965+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -22873,7 +22873,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:07.689158+00:00",
+        "retrievedAt": "2026-11-30T17:18:07.741407+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23165,7 +23165,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:09.539350+00:00",
+        "retrievedAt": "2026-11-30T17:18:09.629746+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23246,7 +23246,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:10.280166+00:00",
+        "retrievedAt": "2026-11-30T17:18:10.388468+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23309,7 +23309,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:12.440290+00:00",
+        "retrievedAt": "2026-11-30T17:18:12.188015+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23393,7 +23393,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:14.368094+00:00",
+        "retrievedAt": "2026-11-30T17:18:13.959536+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23441,7 +23441,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:16.428764+00:00",
+        "retrievedAt": "2026-11-30T17:18:15.747520+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23530,7 +23530,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:22:17.485929+00:00",
+        "retrievedAt": "2026-11-30T17:18:16.625222+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23578,7 +23578,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:01.462855+00:00",
+        "retrievedAt": "2026-11-30T17:19:01.852919+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23655,7 +23655,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:03.744487+00:00",
+        "retrievedAt": "2026-11-30T17:19:04.063794+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23786,7 +23786,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:05.858327+00:00",
+        "retrievedAt": "2026-11-30T17:19:06.151694+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23867,7 +23867,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:06.735421+00:00",
+        "retrievedAt": "2026-11-30T17:19:06.902099+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -23944,7 +23944,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:08.759267+00:00",
+        "retrievedAt": "2026-11-30T17:19:08.619833+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24035,7 +24035,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:10.970609+00:00",
+        "retrievedAt": "2026-11-30T17:19:10.425609+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24083,7 +24083,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:12.968637+00:00",
+        "retrievedAt": "2026-11-30T17:19:12.156269+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24139,7 +24139,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:15.190484+00:00",
+        "retrievedAt": "2026-11-30T17:19:13.997568+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24195,7 +24195,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:16.997548+00:00",
+        "retrievedAt": "2026-11-30T17:19:15.698196+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24403,7 +24403,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:23:18.818767+00:00",
+        "retrievedAt": "2026-11-30T17:19:17.339514+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24501,7 +24501,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:01.850104+00:00",
+        "retrievedAt": "2026-11-30T17:20:02.687745+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24564,7 +24564,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:03.869442+00:00",
+        "retrievedAt": "2026-11-30T17:20:04.938368+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24722,17 +24722,17 @@
         {
           "source": "Wikimedia Commons",
           "scientificName": "Cattleya walkeriana",
-          "title": "File:Cattleya walkeriana 'Tocao’ Gardner, London J. Bot. 2 662 (1843) (44990503684).jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2844990503684%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2844990503684%29.jpg/1280px-Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2844990503684%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner,_London_J._Bot._2_662_(1843)_(44990503684).jpg",
+          "title": "File:Cattleya walkeriana 'Tocao’ Gardner, London J. Bot. 2 662 (1843) (43897584270).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2843897584270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2843897584270%29.jpg/1280px-Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner%2C_London_J._Bot._2_662_%281843%29_%2843897584270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattleya_walkeriana_%27Tocao%E2%80%99_Gardner,_London_J._Bot._2_662_(1843)_(43897584270).jpg",
           "creator": "sunoochi from Sapporo, Hokkaido, Japan",
           "credit": "[Brazil] Cattleya walkeriana 'Tocao’ Gardner, London J. Bot. 2: 662 (1843)",
           "licence": "CC BY 2.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
           "description": "Cattleya walkeriana - (Brazil)",
-          "width": 6842,
-          "height": 4566,
+          "width": 6492,
+          "height": 4333,
           "mime": "image/jpeg"
         }
       ],
@@ -24744,7 +24744,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:05.854489+00:00",
+        "retrievedAt": "2026-11-30T17:20:06.648203+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -24959,7 +24959,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:07.121299+00:00",
+        "retrievedAt": "2026-11-30T17:20:07.700573+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25090,7 +25090,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:08.541834+00:00",
+        "retrievedAt": "2026-11-30T17:20:08.838041+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25291,7 +25291,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:10.184567+00:00",
+        "retrievedAt": "2026-11-30T17:20:10.644720+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25396,7 +25396,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:12.190020+00:00",
+        "retrievedAt": "2026-11-30T17:20:12.364883+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25444,7 +25444,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:14.151476+00:00",
+        "retrievedAt": "2026-11-30T17:20:14.335051+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25500,7 +25500,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:15.943420+00:00",
+        "retrievedAt": "2026-11-30T17:20:16.007580+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25603,7 +25603,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:24:17.098664+00:00",
+        "retrievedAt": "2026-11-30T17:20:17.342417+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25692,7 +25692,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:01.091686+00:00",
+        "retrievedAt": "2026-11-30T17:21:01.049509+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25935,7 +25935,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:03.142141+00:00",
+        "retrievedAt": "2026-11-30T17:21:02.989369+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -25983,7 +25983,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:05.292255+00:00",
+        "retrievedAt": "2026-11-30T17:21:05.062855+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -26060,7 +26060,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:07.126059+00:00",
+        "retrievedAt": "2026-11-30T17:21:06.748031+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -26191,7 +26191,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:08.722915+00:00",
+        "retrievedAt": "2026-11-30T17:21:08.940051+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -26261,7 +26261,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:10.712429+00:00",
+        "retrievedAt": "2026-11-30T17:21:10.608393+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -26309,7 +26309,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:12.653802+00:00",
+        "retrievedAt": "2026-11-30T17:21:12.306942+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
@@ -26379,7 +26379,7 @@
       },
       "provenance": {
         "taxonomySource": "GBIF Backbone Taxonomy",
-        "retrievedAt": "2026-11-23T16:25:14.505778+00:00",
+        "retrievedAt": "2026-11-30T17:21:14.289285+00:00",
         "reviewStatus": "automatically-ingested-needs-editorial-review",
         "dataPolicy": "No inferred morphology, cultivation or distribution fields."
       }
